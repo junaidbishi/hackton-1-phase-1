@@ -1,6 +1,6 @@
 ---
 id: 1
-title: Update Todo App Constitution
+title: Todo In-Memory Python Console App
 stage: constitution
 date: 2026-01-03
 surface: agent
